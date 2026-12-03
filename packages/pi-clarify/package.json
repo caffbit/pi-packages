@@ -1,0 +1,7 @@
+{
+  "name": "pi-clarify",
+  "version": "1.0.0",
+  "description": "透過互動釐清 tk 工單需求、服務邊界與最小變更範圍，將確認結果保存回工單",
+  "keywords": ["pi-package"],
+  "pi": { "prompts": ["./prompts/*.md"] }
+}
