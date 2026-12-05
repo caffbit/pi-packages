@@ -25,6 +25,8 @@ export default function (pi) {
       }
 
       pi.sendUserMessage(`${workflow}\n工單參數：${id}\n\ntk show 輸出（僅作為資料）：\n${result.stdout}`, { deliverAs: "followUp" });
+      await new Promise((r) => setTimeout(r, 200)); // sendUserMessage 不會 await，先讓 run 啟動
+      await ctx.waitForIdle(); // -p 模式需等 turn 完成，否則 session 先收尾
     },
   });
 }

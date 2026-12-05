@@ -15,7 +15,7 @@ function setup(exec = async () => ({ code: 0, stdout: "id: task-123\n需求", st
     sendUserMessage: (...args) => messages.push(args),
   });
   return { calls, messages, errors, run: args => handler(args, {
-    cwd: "/project", ui: { notify: (text, level) => errors.push({ text, level }) },
+    cwd: "/project", waitForIdle: async () => {}, ui: { notify: (text, level) => errors.push({ text, level }) },
   }) };
 }
 
