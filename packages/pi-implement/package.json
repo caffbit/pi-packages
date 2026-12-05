@@ -3,5 +3,7 @@
   "version": "1.0.0",
   "description": "讀取 tk 工單，依已確認的需求實作並驗證",
   "keywords": ["pi-package"],
-  "pi": { "prompts": ["./prompts/*.md"] }
+  "type": "module",
+  "scripts": { "test": "node --test test/*.test.js" },
+  "pi": { "extensions": ["./extensions/implement.js"] }
 }
