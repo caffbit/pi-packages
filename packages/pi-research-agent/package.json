@@ -1,0 +1,10 @@
+{
+  "name": "pi-research-agent",
+  "version": "0.1.0",
+  "description": "將程式庫與外部資料查證委派至可設定模型與 thinking 的唯讀 research subagent",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "pi": { "extensions": ["./extensions/pi-research-agent.ts"] },
+  "scripts": { "test": "node --test test/*.test.ts" },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}
