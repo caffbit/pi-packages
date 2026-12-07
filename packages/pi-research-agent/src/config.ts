@@ -5,7 +5,7 @@ import { randomUUID } from "node:crypto";
 import { isConfig, type Config } from "./agent.ts";
 
 export function configPath(): string {
-  return join(homedir(), ".pi", "agents", "extensions", "pi-research-agent", "config.json");
+  return join(homedir(), ".pi", "agent", "extensions", "pi-research-agent", "config.json");
 }
 
 export function loadConfig(path = configPath()): Config {

@@ -31,7 +31,7 @@ Thinking 支援 `off`、`minimal`、`low`、`medium`、`high`、`xhigh`、`max`�
 
 ## 全域設定
 
-設定寫入 **`~/.pi/agents/extensions/pi-research-agent/config.json`**。所有專案、新 session 及重啟共用；每次執行指令或 tool 都會重新讀取。未設定欄位表示 inherit。
+設定寫入 **`~/.pi/agent/extensions/pi-research-agent/config.json`**。所有專案、新 session 及重啟共用；每次執行指令或 tool 都會重新讀取。未設定欄位表示 inherit。
 
 ```json
 {

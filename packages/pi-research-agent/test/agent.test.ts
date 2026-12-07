@@ -12,7 +12,7 @@ const message = (stopReason: string, text: string, errorMessage?: string) => JSO
 } });
 
 test("global config path matches documented location", () => {
-  assert.equal(configPath(), join(homedir(), ".pi/agents/extensions/pi-research-agent/config.json"));
+  assert.equal(configPath(), join(homedir(), ".pi/agent/extensions/pi-research-agent/config.json"));
 });
 
 test("config saves atomically, reloads, resets and rejects corrupt input", () => {
