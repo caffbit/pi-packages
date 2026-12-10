@@ -1,0 +1,11 @@
+{
+  "name": "tmux-pi-hatch",
+  "version": "1.0.0",
+  "description": "在 tmux popup 中執行 pi 工作階段，並以 fzf 檢視狀態、跳轉與鈴聲提醒",
+  "keywords": ["pi-package"],
+  "type": "module",
+  "license": "MIT",
+  "pi": { "extensions": ["./extensions/pi-hatch.ts"] },
+  "scripts": { "test": "node --test test/*.test.ts" },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+}
