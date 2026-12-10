@@ -190,7 +190,15 @@ cd packages/tmux-pi-hatch
 node --test test/*.test.ts
 ```
 
+## 致謝
+
+- **[tmux-claude-hatch](https://github.com/craftzdog/tmux-claude-hatch)** —
+  Takuya Matsuyama（MIT）。本套件是它的 pi 移植版：picker、popup 啟動器、鈴聲
+  轉發與 jump 邏輯都源自這個專案，原專案的 `LICENSE` 也一併保留。
+- **[fzf](https://github.com/junegunn/fzf)** — picker 介面。
+- **[jq](https://jqlang.org/)** — 解析 agent 狀態檔。
+
 ## 授權
 
-[MIT](LICENSE)，原作為 Takuya Matsuyama 的
-[tmux-claude-hatch](https://github.com/craftzdog/tmux-claude-hatch)。
+[MIT](LICENSE)，版權聲明依原專案：[tmux-claude-hatch](https://github.com/craftzdog/tmux-claude-hatch)
+© Takuya Matsuyama。
