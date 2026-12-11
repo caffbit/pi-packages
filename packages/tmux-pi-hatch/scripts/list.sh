@@ -6,8 +6,8 @@ DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 . "$DIR/helpers.sh"
 
 prefix="$(get_tmux_option @pi_session_prefix 'pi-')"
-w="$(get_tmux_option @pi_popup_width '90%')"
-h="$(get_tmux_option @pi_popup_height '90%')"
+w="$(get_tmux_option @pi_popup_width '100%')"
+h="$(get_tmux_option @pi_popup_height '100%')"
 
 # The client that pressed the key, and the session it is currently attached to.
 # Looked up by exact client_name match rather than "first client anywhere that
@@ -18,7 +18,7 @@ me="${1:-}"
 my_session="$(tmux list-clients -F '#{client_name} #{session_name}' 2>/dev/null |
   awk -v me="$me" '$1 == me { print $2; exit }')"
 
-title=" Sessions "
+title="[ Sessions ]"
 
 # open_picker <host>  — show the picker popup on <host>, or on the default client
 # when <host> is empty. Returns display-popup's own exit status.

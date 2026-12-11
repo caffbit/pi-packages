@@ -13,8 +13,8 @@ prefix="$(get_tmux_option @pi_session_prefix 'pi-')"
 cmd="$(get_tmux_option @pi_command 'pi')"
 args="$(get_tmux_option @pi_args '')"
 [ -n "$args" ] && cmd="$cmd $args"
-w="$(get_tmux_option @pi_popup_width '90%')"
-h="$(get_tmux_option @pi_popup_height '90%')"
+w="$(get_tmux_option @pi_popup_width '100%')"
+h="$(get_tmux_option @pi_popup_height '100%')"
 
 session="${prefix}$(session_hash "$path")"
 
@@ -37,5 +37,5 @@ tmux set-option -t "$session" detach-on-destroy on
 # Record which window launched it, so the picker can jump back here later.
 [ -n "$window" ] && tmux set-option -t "$session" @pi_origin "$window"
 
-title=" Agent "
+title="[ Agent ]"
 tmux display-popup -w "$w" -h "$h" -b rounded -T "$title" -E "tmux attach-session -t '$session'"
