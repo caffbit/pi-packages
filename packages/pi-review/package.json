@@ -1,9 +1,0 @@
-{
-  "name": "pi-review",
-  "version": "1.0.0",
-  "description": "讀取 tk 工單，審查實作是否符合需求、驗收條件與程式品質",
-  "keywords": ["pi-package"],
-  "type": "module",
-  "scripts": { "test": "node --test test/*.test.js" },
-  "pi": { "extensions": ["./extensions/review.js"] }
-}
